@@ -1,13 +1,11 @@
-# assignment-.1-py
-# Program to arrange clothes in an almirah 
-*Start  
+# assignment-2-py
+# start   
 
-n = 3   # number of shelves 
-formal = ["Shirt", "Blazer"] 
-casual = ["T-shirt", "Jeans"] 
-traditional = ["Kurta"]  
-print("Shelf 1 :", formal) 
-print("Shelf 2 :", casual) 
-print("Shelf 3 :", traditional)   
+heavy = ["Shoes", "Jeans"] 
+light = ["T-shirts", "Jacket"] 
+delicate = ["Dress", "Scarf"]  
+print("Bottom of Bag :", heavy) 
+print("Middle of Bag :", light) 
+print("Top of Bag :", delicate)  
 
-*End
+#end
